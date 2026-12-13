@@ -1,7 +1,8 @@
 # 📊 AI-Powered Financial Statement Analyzer
 
 A Python-based financial analysis dashboard that helps users analyze financial statements, evaluate business performance, and understand financial trends through interactive visualizations.
-
+## 🌐 Live Demo
+[Open Financial Statement Analyzer](https://trisha-financial-analyzer.streamlit.app)
 ## 🚀 Project Overview
 
 The Financial Statement Analyzer is designed to simplify financial data analysis. Users can upload financial datasets in CSV or Excel format and automatically calculate important financial metrics.
